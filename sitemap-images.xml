@@ -1,1 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="https://www.yandex.ru/schemas/sitemap-image/1.1">
 
+  <url>
+    <loc>https://ukarina18mrzkv-gif.github.io/ffff/gallery.html</loc>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-top-view.jpg</image:loc>
+      <image:title>Вид сверху на консоль CatOS ESP32</image:title>
+      <image:caption>Портативная игровая консоль CatOS с OLED-дисплеем 128x64</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-side-view.jpg</image:loc>
+      <image:title>Боковой вид консоли CatOS</image:title>
+      <image:caption>Разъём USB-C для прошивки ESP32</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-boot-screen.jpg</image:loc>
+      <image:title>Заставка CatOS v0.1.1D</image:title>
+      <image:caption>OLED дисплей 128x64 SPI при загрузке прошивки</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-tetris.jpg</image:loc>
+      <image:title>Тетрис на CatOS</image:title>
+      <image:caption>Классическая головоломка на ESP32</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-snake.jpg</image:loc>
+      <image:title>Змейка на CatOS</image:title>
+      <image:caption>Управление пятью кнопками</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-flappy.jpg</image:loc>
+      <image:title>Flappy Bird на CatOS</image:title>
+      <image:caption>Преодоление препятствий в полёте</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-arkanoid.jpg</image:loc>
+      <image:title>Арканоид на CatOS</image:title>
+      <image:caption>Разбивание блоков мячом</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-pong.jpg</image:loc>
+      <image:title>Понг на CatOS</image:title>
+      <image:caption>Настольный теннис для двоих</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-dino.jpg</image:loc>
+      <image:title>Dino Runner на CatOS</image:title>
+      <image:caption>Бесконечный раннер</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-pcb-board.jpg</image:loc>
+      <image:title>Печатная плата CatOS PCB</image:title>
+      <image:caption>PCB с разъёмами ESP32 и OLED</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-esp32-module.jpg</image:loc>
+      <image:title>Модуль ESP32 CatOS</image:title>
+      <image:caption>Двухъядерный процессор с WiFi</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-oled-display.jpg</image:loc>
+      <image:title>OLED дисплей 128x64 CatOS</image:title>
+      <image:caption>SPI дисплей для графики игр</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-buttons.jpg</image:loc>
+      <image:title>Кнопки управления CatOS</image:title>
+      <image:caption>Пять тактильных кнопок</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-battery.jpg</image:loc>
+      <image:title>Аккумулятор CatOS</image:title>
+      <image:caption>Литий-ионный аккумулятор</image:caption>
+    </image:image>
+
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/images/catos-logo.png</image:loc>
+      <image:title>Логотип CatOS</image:title>
+      <image:caption>Кот в солнцезащитных очках</image:caption>
+    </image:image>
+
+  </url>
+
+  <url>
+    <loc>https://ukarina18mrzkv-gif.github.io/ffff/index.html</loc>
+    <image:image>
+      <image:loc>https://ukarina18mrzkv-gif.github.io/ffff/logo.png</image:loc>
+      <image:title>Логотип CatOS</image:title>
+      <image:caption>Открытая прошивка ESP32 консоли</image:caption>
+    </image:image>
+  </url>
+
+</urlset>
