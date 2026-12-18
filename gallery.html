@@ -1,1 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Галерея CatOS — фото консоли ESP32</title>
+    <meta name="description" content="Фотографии портативной игровой консоли CatOS на ESP32: печатная плата, OLED-дисплей, игры Tetris, Snake, Flappy Bird.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+    <link rel="stylesheet" href="css/style_index.css">
+    <link rel="icon" href="logo.ico" type="image/x-icon">
+    <style>
+        .gallery-thumb {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.5);
+            cursor: pointer;
+            transition: transform .3s;
+        }
+        .gallery-thumb:hover { transform: scale(1.04); }
+    </style>
+</head>
+<body>
 
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color:#0d0d1a;">
+        <div class="container">
+            <a href="index.html" class="navbar-brand d-flex align-items-center gap-2">
+                <img src="logo.png" alt="CatOS" width="44">
+                <span style="background:linear-gradient(90deg,#f87171,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:700;">CatOS</span>
+            </a>
+            <ul class="navbar-nav ms-auto gap-2">
+                <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link" href="flash.html">Прошить</a></li>
+                <li class="nav-item"><a class="nav-link active" href="gallery.html">Галерея</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://github.com/CatDevCode" target="_blank">GitHub</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="py-5 text-center" style="background:#0d0d1a;">
+        <div class="container">
+            <h1 style="color:#f87171;">Галерея CatOS</h1>
+            <p class="text-muted">Фотографии портативной игровой консоли на ESP32 с OLED-дисплеем</p>
+        </div>
+    </section>
+
+    <section class="py-5" style="background:#1a1a2e;">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-top-view.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Вид сверху на консоль CatOS с OLED-дисплеем 128x64 и пятью кнопками" title="OLED-дисплей и 5 кнопок управления">
+                        <img src="images/catos-top-view.jpg" alt="Вид сверху на консоль CatOS ESP32" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Вид сверху на консоль CatOS</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-side-view.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Боковой ракурс CatOS показывает толщину корпуса и разъём USB-C" title="Разъём USB-C для прошивки">
+                        <img src="images/catos-side-view.jpg" alt="Боковой вид консоли CatOS ESP32" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Боковой вид консоли</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-boot-screen.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Заставка CatOS v0.1.1D на OLED-дисплее при загрузке прошивки" title="Версия прошивки v0.1.1D">
+                        <img src="images/catos-boot-screen.jpg" alt="Заставка CatOS на OLED экране" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Заставка CatOS на экране</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-game-tetris.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Тетрис на консоли CatOS — классическая головоломка с падающими фигурами" title="Головоломка с рекордами">
+                        <img src="images/catos-game-tetris.jpg" alt="Игра Тетрис на консоли CatOS" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Игра Тетрис</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-game-snake.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Змейка на OLED-дисплее CatOS — управление растущей змеёй" title="Классика жанра на ESP32">
+                        <img src="images/catos-game-snake.jpg" alt="Игра Змейка на CatOS ESP32" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Игра Змейка</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-game-flappy.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Flappy Bird на CatOS — преодоление препятствий в полёте" title="Одна кнопка — много нервов">
+                        <img src="images/catos-game-flappy.jpg" alt="Flappy Bird на CatOS ESP32" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Flappy Bird</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-game-arkanoid.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Арканоид на CatOS — разбивание блоков отскакивающим мячом" title="Платформа и мяч на 128x64">
+                        <img src="images/catos-game-arkanoid.jpg" alt="Игра Арканоид на CatOS" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Арканоид</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-game-pong.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Понг на CatOS — настольный теннис для одного или двух игроков" title="Режим дуэли по WiFi">
+                        <img src="images/catos-game-pong.jpg" alt="Игра Понг на CatOS ESP32" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Понг</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-game-dino.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Dino Runner на CatOS — бесконечный раннер в стиле Chrome" title="Прыгай через кактусы">
+                        <img src="images/catos-game-dino.jpg" alt="Dino Runner на CatOS" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Dino Runner</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-pcb-board.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Печатная плата CatOS PCB с разъёмами для ESP32 и OLED" title="Спроектирована в KiCad">
+                        <img src="images/catos-pcb-board.jpg" alt="Печатная плата CatOS PCB" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Печатная плата PCB</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-esp32-module.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Модуль ESP32 — сердце консоли с двухъядерным процессором и WiFi" title="Два ядра, 240 МГц">
+                        <img src="images/catos-esp32-module.jpg" alt="Модуль ESP32 на плате CatOS" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Модуль ESP32</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-oled-display.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="OLED дисплей 128x64 SPI для отображения графики игр" title="Контрастная картинка без засветов">
+                        <img src="images/catos-oled-display.jpg" alt="OLED дисплей 128x64 CatOS" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">OLED дисплей 128x64</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-buttons.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Пять тактильных кнопок CatOS: вверх, вниз, влево, вправо, действие" title="D-pad плюс кнопка OK">
+                        <img src="images/catos-buttons.jpg" alt="Кнопки управления CatOS" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Кнопки управления</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-battery.jpg" class="example-image-link" data-lightbox="catos-gallery" data-title="Литий-ионный аккумулятор обеспечивает автономную работу консоли" title="Часов игры на одном заряде">
+                        <img src="images/catos-battery.jpg" alt="Аккумулятор CatOS ESP32" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Литий-ионный аккумулятор</p>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <a href="images/catos-logo.png" class="example-image-link" data-lightbox="catos-gallery" data-title="Логотип CatOS — кот в солнцезащитных очках" title="Символ открытой прошивки">
+                        <img src="images/catos-logo.png" alt="Логотип CatOS кот в очках" class="gallery-thumb">
+                    </a>
+                    <p class="text-center mt-2 small text-light">Логотип CatOS</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "name": "Галерея CatOS — фото консоли ESP32",
+      "description": "Фотографии портативной игровой консоли CatOS на базе ESP32",
+      "image": [
+        {"@type":"ImageObject","name":"Вид сверху на консоль CatOS","description":"Консоль CatOS с OLED-дисплеем 128x64","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-top-view.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-top-view.jpg"},
+        {"@type":"ImageObject","name":"Боковой вид консоли CatOS","description":"Толщина корпуса и разъём USB-C","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-side-view.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-side-view.jpg"},
+        {"@type":"ImageObject","name":"Заставка CatOS на OLED","description":"Заставка v0.1.1D на дисплее","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-boot-screen.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-boot-screen.jpg"},
+        {"@type":"ImageObject","name":"Тетрис на CatOS","description":"Головоломка с падающими фигурами","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-tetris.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-tetris.jpg"},
+        {"@type":"ImageObject","name":"Змейка на CatOS","description":"Управление растущей змеёй","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-snake.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-snake.jpg"},
+        {"@type":"ImageObject","name":"Flappy Bird на CatOS","description":"Преодоление препятствий в полёте","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-flappy.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-flappy.jpg"},
+        {"@type":"ImageObject","name":"Арканоид на CatOS","description":"Разбивание блоков мячом","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-arkanoid.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-arkanoid.jpg"},
+        {"@type":"ImageObject","name":"Понг на CatOS","description":"Настольный теннис для двоих","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-pong.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-pong.jpg"},
+        {"@type":"ImageObject","name":"Dino Runner на CatOS","description":"Бесконечный раннер","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-dino.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-game-dino.jpg"},
+        {"@type":"ImageObject","name":"Печатная плата CatOS","description":"PCB с разъёмами ESP32 и OLED","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-pcb-board.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-pcb-board.jpg"},
+        {"@type":"ImageObject","name":"Модуль ESP32","description":"Двухъядерный процессор с WiFi","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-esp32-module.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-esp32-module.jpg"},
+        {"@type":"ImageObject","name":"OLED дисплей 128x64","description":"SPI дисплей для игр","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-oled-display.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-oled-display.jpg"},
+        {"@type":"ImageObject","name":"Кнопки управления","description":"Пять тактильных кнопок","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-buttons.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-buttons.jpg"},
+        {"@type":"ImageObject","name":"Аккумулятор CatOS","description":"Литий-ионный аккумулятор","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-battery.jpg","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-battery.jpg"},
+        {"@type":"ImageObject","name":"Логотип CatOS","description":"Кот в солнцезащитных очках","contentUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-logo.png","thumbnailUrl":"https://ukarina18mrzkv-gif.github.io/ffff/images/catos-logo.png"}
+      ]
+    }
+    </script>
+
+    <footer class="text-center py-4" style="background:#0d0d1a;color:#5a5a7a;border-top:1px solid #2a2a3e;">
+        <p>© 2026 CatOS by <a href="https://github.com/CatDevCode" target="_blank" style="color:#8b5cf6;">CatDevCode</a></p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
